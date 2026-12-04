@@ -1,0 +1,30 @@
+name: Texto sin traducir o mal traducido
+description: Avisa de un texto del panel que sale en inglés o con una traducción mejorable.
+labels: ["traducción"]
+body:
+  - type: input
+    id: original
+    attributes:
+      label: Texto que ves en el panel
+      placeholder: "Deploy key"
+    validations:
+      required: true
+  - type: input
+    id: propuesta
+    attributes:
+      label: Traducción que propones (opcional)
+  - type: input
+    id: donde
+    attributes:
+      label: ¿En qué página aparece?
+      placeholder: "Servidores > Ajustes"
+  - type: input
+    id: version
+    attributes:
+      label: Versión de Coolify
+      placeholder: "4.7.10"
+  - type: textarea
+    id: captura
+    attributes:
+      label: Captura de pantalla (opcional)
+      description: Arrastra aquí la imagen. Tapa antes IPs, dominios o datos privados.

@@ -1,0 +1,20 @@
+name: Problema con la instalación
+description: El instalador falla o el panel se comporta raro con la traducción.
+labels: ["problema"]
+body:
+  - type: textarea
+    id: que
+    attributes:
+      label: ¿Qué ha pasado?
+    validations:
+      required: true
+  - type: textarea
+    id: salida
+    attributes:
+      label: Salida del instalador o de `journalctl -t coolify-es`
+      render: shell
+  - type: input
+    id: version
+    attributes:
+      label: Versión de Coolify y sistema operativo
+      placeholder: "Coolify 4.7.10 · Ubuntu 24.04"
